@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Dileep Kumar Adari!
 
-**Software Engineer @ Chubb** | **Google Summer of Code 2025 Contributor and 2026 Mentor @ Joomla! CMS** | **Open Source Contributor**  
+**Product Engineer @ Crustdata** | **Google Summer of Code 2025 Contributor and 2026 Mentor @ Joomla! CMS** | **Open Source Contributor**  
 
 🎓 B.Tech in Computer Science (Honors), IIIT Hyderabad (2022-2026) | 🌍 From Visakhapatnam, Andhra Pradesh, India
 
@@ -10,22 +10,21 @@ Visit **[My Portfolio](https://dileepadari.dev)**
 
 ## 🔍 What I'm Up To
 
-Software engineer and open-source enthusiast working across full-stack web development, developer tools, and human-centered software design. I build scalable, cloud-native applications with a focus on performance, accessibility, and a genuinely good user experience.
+I like building the whole thing: the screens people use, the API behind them and the database under it. I care about how software feels to use as much as how it works inside.
 
 **Currently:**
-- **Software Engineer** - building enterprise software at Chubb.
-- **Open Source Mentor & Contributor** - GSoC 2026 mentor and 2025 contributor with Joomla! CMS.
+- **Product Engineer** - building product at Crustdata.
 
 **Previously, I've worn a few other hats:**
+- **Site reliability and quality infrastructure** - at Chubb.
+- **Open Source Mentor & Contributor** - GSoC 2026 mentor and 2025 contributor with Joomla! CMS.
 - **Researcher** - AI-assisted tools and usability/design research.
 - **Web Administrator** - maintaining web infrastructure and security.
 - **Community Organizer** - building and supporting different clubs.
 
-I'm passionate about solving hard engineering problems, contributing to open source, and building software people actually enjoy using.
-
 ## Current Focus
 
-I'm beginning my journey as a **Software Engineer at Chubb** while staying active in open source. Day to day, I'm focused on building scalable full-stack applications, exploring AI-powered developer tools, and deepening my grasp of cloud, system design, and distributed systems - all with human-centered design principles guiding how I build.
+I work on product at **Crustdata**, and in my own time on [WorkOS](https://workos.dileepadari.dev), [MoneyOS](https://moneyos.dileepadari.dev) and [LifeOS](https://lifeos.dileepadari.dev): three apps for running my own work, money and days, on one sign-in.
 
 ---
 
